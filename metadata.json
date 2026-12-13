@@ -1,0 +1,6 @@
+{
+  "name": "Curso de GNU/Linux - Ariel A. Deplante",
+  "description": "Página HTML5 Canvas del Curso de GNU/Linux desde la terminal por Ariel A. Deplante, con terminal Linux moderna interactiva y muestra de 35 comandos con quiz Verdadero o Falso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
